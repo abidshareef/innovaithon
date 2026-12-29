@@ -1,0 +1,42 @@
+{
+  "total_rows": 5791,
+  "by_source": {
+    "kit": 2560,
+    "procedural_step": 1440,
+    "ood_aptitude": 1791
+  },
+  "n_distinct_tasks": 22,
+  "token_stats": {
+    "min": 142,
+    "p50": 297,
+    "mean": 306.1,
+    "p95": 500,
+    "max": 680
+  },
+  "counts": {
+    "dropped_dup_or_eval": 2961,
+    "dropped_too_long": 126,
+    "kept_kit/arith": 320,
+    "kept_kit/blood": 320,
+    "kept_kit/calendar": 320,
+    "kept_kit/coding": 320,
+    "kept_kit/direction": 320,
+    "kept_kit/scheduling": 320,
+    "kept_kit/seating": 320,
+    "kept_kit/series": 320,
+    "kept_ood_aptitude/coded_inequalities": 250,
+    "kept_ood_aptitude/combinatorics_count": 41,
+    "kept_ood_aptitude/knights_knaves": 250,
+    "kept_ood_aptitude/machine_input_output": 250,
+    "kept_ood_aptitude/mini_sudoku_4x4": 250,
+    "kept_ood_aptitude/operator_swap_bodmas": 250,
+    "kept_ood_aptitude/syllogisms": 250,
+    "kept_ood_aptitude/venn_inclusion": 250,
+    "kept_procedural_step/calendar_mod": 240,
+    "kept_procedural_step/coded_kinship": 240,
+    "kept_procedural_step/differences": 240,
+    "kept_procedural_step/interleaved": 240,
+    "kept_procedural_step/ranking_chain": 240,
+    "kept_procedural_step/swaps": 240
+  }
+}

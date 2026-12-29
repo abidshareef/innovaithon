@@ -1,0 +1,486 @@
+{
+ "kit/train": {
+  "rows": 50000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 50000,
+   "family": 50000,
+   "difficulty": 50000,
+   "answer_type": 50000,
+   "question": 50000,
+   "answer": 50000,
+   "solution": 50000
+  },
+  "missing": {},
+  "tasks": {
+   "scheduling": 6250,
+   "calendar": 6250,
+   "blood": 6250,
+   "coding": 6250,
+   "direction": 6250,
+   "seating": 6250,
+   "arith": 6250,
+   "series": 6250
+  },
+  "n_tasks": 8,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 430,
+   "p50": 339,
+   "p95": 948,
+   "max": 1596
+  },
+  "target_chars": {
+   "mean": 474,
+   "p50": 373,
+   "p95": 1203,
+   "max": 2929
+  },
+  "non_ascii_rows": 2281,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 1005,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "kit/dev": {
+  "rows": 1000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 1000,
+   "family": 1000,
+   "difficulty": 1000,
+   "answer_type": 1000,
+   "question": 1000,
+   "answer": 1000,
+   "solution": 1000
+  },
+  "missing": {},
+  "tasks": {
+   "arith": 125,
+   "blood": 125,
+   "calendar": 125,
+   "coding": 125,
+   "direction": 125,
+   "scheduling": 125,
+   "seating": 125,
+   "series": 125
+  },
+  "n_tasks": 8,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 431,
+   "p50": 337,
+   "p95": 976,
+   "max": 1465
+  },
+  "target_chars": {
+   "mean": 475,
+   "p50": 380,
+   "p95": 1154,
+   "max": 2533
+  },
+  "non_ascii_rows": 51,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 18,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "kit/dev_unlabeled": {
+  "rows": 1000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 1000,
+   "question": 1000
+  },
+  "missing": {},
+  "tasks": {
+   "": 1000
+  },
+  "n_tasks": 1,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 429,
+   "p50": 338,
+   "p95": 917,
+   "max": 1453
+  },
+  "target_chars": {
+   "mean": 0,
+   "p50": 0,
+   "p95": 0,
+   "max": 0
+  },
+  "non_ascii_rows": 51,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 30,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "reasoning/train": {
+  "rows": 1080000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 1080000,
+   "task": 1080000,
+   "messages": 1080000,
+   "answer": 1080000
+  },
+  "missing": {},
+  "tasks": {
+   "assignment": 90000,
+   "grid": 90000,
+   "kinship": 90000,
+   "social_lookup": 90000,
+   "alternating": 90000,
+   "swaps": 90000,
+   "navigation": 90000,
+   "interleaved": 90000,
+   "differences": 90000,
+   "ranking": 90000,
+   "shared_ancestor": 90000,
+   "family_lookup": 90000
+  },
+  "n_tasks": 12,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 261,
+   "p50": 225,
+   "p95": 448,
+   "max": 511
+  },
+  "target_chars": {
+   "mean": 109,
+   "p50": 105,
+   "p95": 151,
+   "max": 181
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 0,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "reasoning/validation": {
+  "rows": 12000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 12000,
+   "task": 12000,
+   "messages": 12000,
+   "answer": 12000
+  },
+  "missing": {},
+  "tasks": {
+   "shared_ancestor": 1000,
+   "differences": 1000,
+   "kinship": 1000,
+   "social_lookup": 1000,
+   "interleaved": 1000,
+   "family_lookup": 1000,
+   "assignment": 1000,
+   "grid": 1000,
+   "ranking": 1000,
+   "swaps": 1000,
+   "alternating": 1000,
+   "navigation": 1000
+  },
+  "n_tasks": 12,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 260,
+   "p50": 225,
+   "p95": 447,
+   "max": 498
+  },
+  "target_chars": {
+   "mean": 109,
+   "p50": 106,
+   "p95": 151,
+   "max": 177
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 0,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "reasoning/test": {
+  "rows": 12000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 12000,
+   "task": 12000,
+   "messages": 12000,
+   "answer": 12000
+  },
+  "missing": {},
+  "tasks": {
+   "alternating": 1000,
+   "shared_ancestor": 1000,
+   "ranking": 1000,
+   "assignment": 1000,
+   "family_lookup": 1000,
+   "social_lookup": 1000,
+   "differences": 1000,
+   "interleaved": 1000,
+   "kinship": 1000,
+   "grid": 1000,
+   "navigation": 1000,
+   "swaps": 1000
+  },
+  "n_tasks": 12,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 261,
+   "p50": 225,
+   "p95": 450,
+   "max": 502
+  },
+  "target_chars": {
+   "mean": 109,
+   "p50": 106,
+   "p95": 152,
+   "max": 177
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 0,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "reasoning/challenge": {
+  "rows": 12000,
+  "malformed_lines": 0,
+  "fields": {
+   "id": 12000,
+   "task": 12000,
+   "messages": 12000,
+   "answer": 12000
+  },
+  "missing": {},
+  "tasks": {
+   "ranking": 1000,
+   "interleaved": 1000,
+   "shared_ancestor": 1000,
+   "assignment": 1000,
+   "swaps": 1000,
+   "grid": 1000,
+   "alternating": 1000,
+   "navigation": 1000,
+   "social_lookup": 1000,
+   "kinship": 1000,
+   "differences": 1000,
+   "family_lookup": 1000
+  },
+  "n_tasks": 12,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 329,
+   "p50": 285,
+   "p95": 563,
+   "max": 606
+  },
+  "target_chars": {
+   "mean": 126,
+   "p50": 121,
+   "p95": 170,
+   "max": 199
+  },
+  "non_ascii_rows": 6000,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 0,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "family/train": {
+  "rows": 560000,
+  "malformed_lines": 0,
+  "fields": {
+   "task": 560000,
+   "question": 560000,
+   "reasoning": 560000,
+   "answer": 560000
+  },
+  "missing": {},
+  "tasks": {
+   "calendar": 40000,
+   "series": 40000,
+   "coded_family": 40000,
+   "turns": 40000,
+   "branch": 40000,
+   "in_laws": 40000,
+   "generation": 40000,
+   "inverse": 40000,
+   "substitution": 40000,
+   "scheduling": 40000,
+   "photo": 40000,
+   "arithmetic": 40000,
+   "seating": 40000,
+   "clock": 40000
+  },
+  "n_tasks": 14,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 196,
+   "p50": 202,
+   "p95": 314,
+   "max": 369
+  },
+  "target_chars": {
+   "mean": 88,
+   "p50": 87,
+   "p95": 127,
+   "max": 133
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 40000,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "family/validation": {
+  "rows": 14000,
+  "malformed_lines": 0,
+  "fields": {
+   "task": 14000,
+   "question": 14000,
+   "reasoning": 14000,
+   "answer": 14000
+  },
+  "missing": {},
+  "tasks": {
+   "in_laws": 1000,
+   "calendar": 1000,
+   "coded_family": 1000,
+   "clock": 1000,
+   "scheduling": 1000,
+   "arithmetic": 1000,
+   "inverse": 1000,
+   "generation": 1000,
+   "seating": 1000,
+   "turns": 1000,
+   "photo": 1000,
+   "substitution": 1000,
+   "series": 1000,
+   "branch": 1000
+  },
+  "n_tasks": 14,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 196,
+   "p50": 202,
+   "p95": 314,
+   "max": 365
+  },
+  "target_chars": {
+   "mean": 88,
+   "p50": 87,
+   "p95": 128,
+   "max": 133
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 1000,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "family/test": {
+  "rows": 14000,
+  "malformed_lines": 0,
+  "fields": {
+   "task": 14000,
+   "question": 14000,
+   "reasoning": 14000,
+   "answer": 14000
+  },
+  "missing": {},
+  "tasks": {
+   "substitution": 1000,
+   "inverse": 1000,
+   "turns": 1000,
+   "seating": 1000,
+   "calendar": 1000,
+   "in_laws": 1000,
+   "series": 1000,
+   "generation": 1000,
+   "arithmetic": 1000,
+   "branch": 1000,
+   "coded_family": 1000,
+   "photo": 1000,
+   "clock": 1000,
+   "scheduling": 1000
+  },
+  "n_tasks": 14,
+  "dup_questions": 0,
+  "q_chars": {
+   "mean": 248,
+   "p50": 235,
+   "p95": 435,
+   "max": 455
+  },
+  "target_chars": {
+   "mean": 95,
+   "p50": 89,
+   "p95": 132,
+   "max": 138
+  },
+  "non_ascii_rows": 0,
+  "pii_email_rows": 0,
+  "pii_phone_like_rows": 1000,
+  "answer_line_missing": 0,
+  "answer_line_mismatch": 0
+ },
+ "_cross_overlap_normalised_questions": {},
+ "_kit_answer_types": {
+  "name": 7031,
+  "decimal": 5556,
+  "word": 11438,
+  "day": 4951,
+  "integer": 11630,
+  "direction": 3999,
+  "sequence": 3869,
+  "time": 1526
+ },
+ "_kit_difficulty_by_family": {
+  "arith": {
+   "3": 2104,
+   "2": 2063,
+   "1": 2083
+  },
+  "blood": {
+   "1": 1778,
+   "3": 2289,
+   "2": 2183
+  },
+  "calendar": {
+   "2": 2044,
+   "3": 2117,
+   "1": 2089
+  },
+  "coding": {
+   "1": 2084,
+   "2": 2083,
+   "3": 2083
+  },
+  "direction": {
+   "2": 2458,
+   "3": 2464,
+   "1": 1328
+  },
+  "scheduling": {
+   "3": 2083,
+   "1": 2084,
+   "2": 2083
+  },
+  "seating": {
+   "1": 2084,
+   "2": 2083,
+   "3": 2083
+  },
+  "series": {
+   "3": 2704,
+   "1": 1585,
+   "2": 1961
+  }
+ }
+}

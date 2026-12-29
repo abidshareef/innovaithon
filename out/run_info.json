@@ -1,0 +1,20 @@
+{
+  "n_params": 1720574976,
+  "backend": "hf_4bit_nf4",
+  "base_model": ".",
+  "adapter": null,
+  "weight_sha256": {
+    "model.safetensors": "41a8c22f298e928ed04e69a3ff9e4ccfe2a5c0135287951f54f734abd587a6e7"
+  },
+  "n_puzzles": 1000,
+  "n_answered": 1000,
+  "total_generated_tokens": 430106,
+  "mean_generated_tokens": 430.11,
+  "gpus": [
+    "NVIDIA GeForce RTX 3050 Laptop GPU"
+  ],
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.1",
+  "python": "3.11.9",
+  "wall_seconds": 3796.4
+}

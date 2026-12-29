@@ -1,0 +1,47 @@
+{
+  "run": "pure_rft_v7",
+  "args": {
+    "run": "pure_rft_v7",
+    "train_file": "data/train_pure_onpolicy_v7.jsonl",
+    "max_steps": 48,
+    "epochs": 2.7,
+    "lr": 4.8e-05,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "use_dora": false,
+    "loss_mode": "dft",
+    "tau_floor": 0.2,
+    "max_seq_tokens": 860,
+    "grad_accum": 8,
+    "eval_steps": 48,
+    "save_steps": 48,
+    "train_limit": 0,
+    "val_limit": 120,
+    "init_adapter": null
+  },
+  "data_stats": {
+    "train": 145,
+    "train_dropped_too_long": 1,
+    "val": 120,
+    "val_dropped": 0,
+    "tok_mean": 370.5,
+    "tok_p50": 335,
+    "tok_p95": 686,
+    "tok_max": 824,
+    "target_tokens": 35196
+  },
+  "seed": 1234,
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "trl": "1.20.0",
+    "bitsandbytes": "0.51.0"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_total_gb": 4.0
+  }
+}

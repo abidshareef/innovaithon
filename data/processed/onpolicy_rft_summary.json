@@ -1,0 +1,16 @@
+{
+  "total_prompts": 178,
+  "kept_onpolicy_rows": 102,
+  "solve_rate": 0.573,
+  "pass_hist": {
+    "0": 76,
+    "1": 47,
+    "2": 28,
+    "3": 27
+  },
+  "by_source": {
+    "kit": 29,
+    "procedural_step": 33,
+    "ood_aptitude": 40
+  }
+}

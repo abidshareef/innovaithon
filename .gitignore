@@ -1,0 +1,58 @@
+# Virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+.huggingface/
+
+# Secrets & credentials
+.env
+.env.*
+*secret*
+*token*
+*.pem
+*.key
+
+# Model weights & binaries (> 95 MB GitHub limit — hosted via fixed-version weight download link)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.onnx
+weights/
+models/
+Qwen3-ASR-0.6B/
+Qwen3-ASR-1.7B/
+Qwen3-ForcedAligner-0.6B/
+
+# Raw external archives & large datasets (regenerated deterministically via training/*.py)
+*.zip
+*.tar.gz
+*.parquet
+raw/
+data/train.jsonl
+data/validation.jsonl
+data/test.jsonl
+data/train_dft.jsonl
+data/train_master_s1.jsonl
+data/onpolicy_harvest_cache.jsonl
+dev.jsonl
+dev_inputs.jsonl
+dev_unlabeled.jsonl
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+out/.progress_cache.jsonl
+logs/dev_eval_out/.progress_cache.jsonl
+logs/dev_eval_out/generations.jsonl
+logs/_video_handoff_staging/
+logs/dryrun_out/
+logs/train/sft_v1_stdout.log

@@ -1,0 +1,47 @@
+{
+  "run": "lora32_dft_smoke",
+  "args": {
+    "run": "lora32_dft_smoke",
+    "train_file": "data/train_dft.jsonl",
+    "max_steps": 10,
+    "epochs": 1.0,
+    "lr": 0.00015,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "use_dora": false,
+    "loss_mode": "dft",
+    "tau_floor": 0.15,
+    "max_seq_tokens": 720,
+    "grad_accum": 16,
+    "eval_steps": 10,
+    "save_steps": 10,
+    "train_limit": 320,
+    "val_limit": 48,
+    "init_adapter": null
+  },
+  "data_stats": {
+    "train": 320,
+    "train_dropped_too_long": 0,
+    "val": 47,
+    "val_dropped": 1,
+    "tok_mean": 304.1,
+    "tok_p50": 296,
+    "tok_p95": 496,
+    "tok_max": 593,
+    "target_tokens": 54291
+  },
+  "seed": 1234,
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "trl": "1.20.0",
+    "bitsandbytes": "0.51.0"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_total_gb": 4.0
+  }
+}

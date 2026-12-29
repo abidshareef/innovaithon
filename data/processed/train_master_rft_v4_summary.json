@@ -1,0 +1,34 @@
+{
+  "total_rows": 756,
+  "pure_onpolicy_rows": 146,
+  "official_8_onpolicy_counts": {
+    "arith": 8,
+    "blood": 7,
+    "calendar": 8,
+    "coding": 6,
+    "direction": 4,
+    "scheduling": 5,
+    "seating": 3,
+    "series": 8
+  },
+  "official_8_total_counts": {
+    "arith": 53,
+    "blood": 52,
+    "calendar": 53,
+    "coding": 51,
+    "direction": 49,
+    "scheduling": 50,
+    "seating": 48,
+    "series": 53
+  },
+  "by_source": {
+    "hf_synlogic": 57,
+    "procedural_step": 84,
+    "kit": 409,
+    "ood_aptitude": 89,
+    "hf_gsm8k": 56,
+    "hf_aqua_rat": 55,
+    "hf_zebralogic": 6
+  },
+  "n_distinct_tasks": 28
+}

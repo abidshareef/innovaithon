@@ -1,0 +1,60 @@
+{
+ "train": {
+  "rows": 19500,
+  "by_source": {
+   "kit": 8000,
+   "family": 5500,
+   "reasoning": 6000
+  },
+  "by_family_split": {
+   "train": 19500
+  },
+  "tasks": 29
+ },
+ "validation": {
+  "rows": 1050,
+  "by_source": {
+   "kit": 400,
+   "reasoning": 300,
+   "family": 350
+  },
+  "by_family_split": {
+   "seen": 260,
+   "harder": 140,
+   "ext_seen": 525,
+   "unseen": 125
+  },
+  "tasks": 34
+ },
+ "test": {
+  "rows": 2900,
+  "by_source": {
+   "kit": 1000,
+   "reasoning": 1200,
+   "family": 700
+  },
+  "by_family_split": {
+   "seen": 626,
+   "harder": 374,
+   "ext_seen": 1050,
+   "unseen": 250,
+   "ext_harder": 500,
+   "unseen_harder": 100
+  },
+  "tasks": 34
+ },
+ "train_dropped": {},
+ "heldout_unseen": {
+  "reasoning": [
+   "grid",
+   "social_lookup"
+  ],
+  "family": [
+   "clock",
+   "photo",
+   "turns"
+  ]
+ },
+ "seed": 1234,
+ "scale": 1.0
+}

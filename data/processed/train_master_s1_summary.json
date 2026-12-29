@@ -1,0 +1,71 @@
+{
+  "total_rows": 6310,
+  "official_8_classes_totals": {
+    "arith": 420,
+    "blood": 420,
+    "calendar": 420,
+    "coding": 420,
+    "direction": 420,
+    "scheduling": 420,
+    "seating": 420,
+    "series": 420
+  },
+  "official_8_classes_by_difficulty": {
+    "arith": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "blood": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "calendar": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "coding": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "direction": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "scheduling": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "seating": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    },
+    "series": {
+      "L1": 140,
+      "L2": 140,
+      "L3": 140
+    }
+  },
+  "by_source": {
+    "kit": 3360,
+    "hf_gsm8k": 500,
+    "procedural_step": 720,
+    "hf_synlogic": 400,
+    "ood_aptitude": 881,
+    "hf_aqua_rat": 449
+  },
+  "n_distinct_tasks": 27,
+  "token_stats": {
+    "min": 111,
+    "p50": 287,
+    "mean": 310.7,
+    "p95": 569,
+    "max": 920
+  }
+}

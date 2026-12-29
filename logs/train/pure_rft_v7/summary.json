@@ -1,0 +1,9 @@
+{
+  "train_loss": 0.07544704309354226,
+  "seconds": 355.6,
+  "steps": 48,
+  "best_checkpoint": "D:\\Qwen\\models/checkpoints\\pure_rft_v7\\checkpoint-48",
+  "best_eval_loss": 3.8202006816864014,
+  "gpu_max_alloc_gb": 2.128,
+  "train_tokens_per_s": 400.0
+}

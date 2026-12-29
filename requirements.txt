@@ -1,0 +1,16 @@
+# Submission Runtime Dependencies — Small Brain, Big Reasoning (Innov-AI-tion 2027, IIT Hyderabad)
+# Target Organizer Environment already preinstalls:
+#   Python 3.14 | PyTorch 2.13 | transformers 5.19 | peft 0.22 | vLLM 0.32
+# Only lightweight, pure-Python / ABI-compatible Hugging Face helpers are listed below
+# with compatible lower bounds so preinstalled torch / vllm / transformers / peft are never overwritten.
+
+accelerate>=1.0.0
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+
+# Optional packages used ONLY for 4-bit QLoRA training on <= 8 GB consumer GPUs or Kaggle (not required on 20 GB RTX 4000 Ada):
+# bitsandbytes>=0.45.0
+# trl>=0.15.0
+# datasets>=3.0.0
+# pyyaml>=6.0

@@ -1,0 +1,47 @@
+{
+  "run": "master_v4",
+  "args": {
+    "run": "master_v4",
+    "train_file": "data/train_master_rft_v4.jsonl",
+    "max_steps": 100,
+    "epochs": 2.5,
+    "lr": 6e-05,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "use_dora": false,
+    "loss_mode": "dft",
+    "tau_floor": 0.18,
+    "max_seq_tokens": 940,
+    "grad_accum": 12,
+    "eval_steps": 50,
+    "save_steps": 50,
+    "train_limit": 0,
+    "val_limit": 120,
+    "init_adapter": null
+  },
+  "data_stats": {
+    "train": 755,
+    "train_dropped_too_long": 1,
+    "val": 120,
+    "val_dropped": 0,
+    "tok_mean": 328.7,
+    "tok_p50": 299,
+    "tok_p95": 634,
+    "tok_max": 917,
+    "target_tokens": 134949
+  },
+  "seed": 1234,
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "trl": "1.20.0",
+    "bitsandbytes": "0.51.0"
+  },
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "gpu_total_gb": 4.0
+  }
+}

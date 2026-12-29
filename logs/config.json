@@ -1,0 +1,35 @@
+{
+  "run_name": "rft_v3",
+  "base_model": "Qwen/Qwen3-1.7B",
+  "architecture": "Qwen3ForCausalLM",
+  "tie_word_embeddings": true,
+  "n_params": 1720574976,
+  "trainable_lora_params": 34865152,
+  "training_seed": 1234,
+  "rollout_harvest_seed": 1537,
+  "loss_mode": "dft",
+  "tau_floor": 0.2,
+  "learning_rate": 5e-05,
+  "lr_scheduler_type": "cosine",
+  "warmup_ratio": 0.05,
+  "max_steps": 50,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "max_seq_tokens": 720,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "lora_dropout": 0.0,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "train_file": "data/train_onpolicy_rft.jsonl",
+  "weight_sha256": {
+    "model.safetensors": "41a8c22f298e928ed04e69a3ff9e4ccfe2a5c0135287951f54f734abd587a6e7"
+  }
+}

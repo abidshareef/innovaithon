@@ -1,0 +1,9 @@
+{
+ "train_loss": 2.093357038497925,
+ "seconds": 146.41973209381104,
+ "steps": 10,
+ "best_checkpoint": "D:\\Qwen\\models/checkpoints\\smoke\\checkpoint-10",
+ "best_eval_loss": 1.7433202266693115,
+ "gpu_max_alloc_gb": 4.307,
+ "train_tokens_per_s": 238.5300089036036
+}

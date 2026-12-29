@@ -1,0 +1,9 @@
+{
+  "train_loss": 0.24159096479415892,
+  "seconds": 135.0,
+  "steps": 10,
+  "best_checkpoint": "D:\\Qwen\\models/checkpoints\\lora32_dft_smoke\\checkpoint-10",
+  "best_eval_loss": 1.583310842514038,
+  "gpu_max_alloc_gb": 2.128,
+  "train_tokens_per_s": 360.4
+}

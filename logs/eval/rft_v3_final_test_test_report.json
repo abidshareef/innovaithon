@@ -1,0 +1,392 @@
+{
+  "n": 54,
+  "generated": 54,
+  "answer_line_rate": 1.0,
+  "truncated_rate": 0.0,
+  "mean_tokens_per_puzzle": 1943.5,
+  "mean_tokens_per_sample": 444.7,
+  "mean_samples_per_puzzle": 4.37,
+  "overall_micro_acc": 0.42592592592592593,
+  "split_macro_acc": {
+    "ext_seen": 0.6190476190476191,
+    "unseen": 0.2,
+    "harder": 0.125,
+    "seen": 0.375,
+    "ext_harder": 0.4,
+    "unseen_harder": 0.5
+  },
+  "objective_proxy": 0.20974633575272308,
+  "per_task": {
+    "family/arithmetic": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/branch": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/calendar": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/clock": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/coded_family": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/generation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/in_laws": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/inverse": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/photo": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/scheduling": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/substitution": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/turns": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "kit/arith": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "kit/blood": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/calendar": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "kit/coding": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/direction": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "kit/scheduling": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/seating": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/series": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/alternating": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/assignment": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/differences": {
+      "acc": 1.0,
+      "n": 2
+    },
+    "reasoning/family_lookup": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/grid": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/interleaved": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "reasoning/kinship": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/navigation": {
+      "acc": 1.0,
+      "n": 2
+    },
+    "reasoning/ranking": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/shared_ancestor": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "reasoning/social_lookup": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "reasoning/swaps": {
+      "acc": 1.0,
+      "n": 2
+    }
+  },
+  "per_split_task": {
+    "ext_harder|reasoning/alternating": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/assignment": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/differences": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/family_lookup": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/interleaved": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/kinship": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/navigation": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/ranking": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/shared_ancestor": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_harder|reasoning/swaps": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/arithmetic": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/branch": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/calendar": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/coded_family": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/generation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/in_laws": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/inverse": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/scheduling": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/substitution": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/alternating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/assignment": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/differences": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/family_lookup": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/interleaved": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/kinship": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/navigation": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/ranking": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/shared_ancestor": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/swaps": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "harder|kit/arith": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/blood": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/calendar": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/coding": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/direction": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "harder|kit/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/arith": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "seen|kit/blood": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/calendar": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "seen|kit/coding": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/direction": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/series": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "unseen_harder|reasoning/grid": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "unseen_harder|reasoning/social_lookup": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|family/clock": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|family/photo": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "unseen|family/turns": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|reasoning/grid": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|reasoning/social_lookup": {
+      "acc": 0.0,
+      "n": 1
+    }
+  },
+  "name": "rft_v3_final_test",
+  "split": "test",
+  "adapter": "models/final/adapter",
+  "args": {
+    "split": "test",
+    "name": "rft_v3_final_test",
+    "adapter": "models/final/adapter",
+    "lora_scale": 1.0,
+    "per_task": 1,
+    "wave1": 3,
+    "wave2": 2,
+    "temperature": 0.65,
+    "think_budget": 910,
+    "max_new": 1024,
+    "batch_seqs": 6,
+    "enable_thinking": true
+  }
+}

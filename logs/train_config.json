@@ -1,0 +1,138 @@
+{
+  "run_name": "rft_v3",
+  "base_model": "Qwen/Qwen3-1.7B",
+  "base_model_local_path": "models/base/Qwen3-1.7B",
+  "architecture": "Qwen3ForCausalLM",
+  "tie_word_embeddings": true,
+  "n_params": 1720574976,
+  "trainable_lora_params": 34865152,
+  "command": "python training/train_dft.py --run rft_v3 --train-file data/train_onpolicy_rft.jsonl --max-steps 50 --epochs 3.0 --lr 5e-5 --lora-r 32 --lora-alpha 64 --no-dora --loss-mode dft --tau-floor 0.20 --max-seq-tokens 720 --grad-accum 8 --eval-steps 25 --save-steps 25 --val-limit 120",
+  "seeds": {
+    "training_seed": 1234,
+    "corpus_builder_seed": 1234,
+    "rollout_harvest_seed": 1537
+  },
+  "hyperparameters": {
+    "method": "Pure On-Policy Concise RFT + Floor-Stabilized Dynamic Fine-Tuning (DFT)",
+    "loss_formula": "L_DFT(y_t) = -max(stop_grad(p_theta(y_t)), tau_floor) * log p_theta(y_t) * sample_weight",
+    "tau_floor": 0.2,
+    "max_steps": 50,
+    "epochs_completed": 3.8713,
+    "learning_rate": 5e-05,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "optimizer": "paged_adamw_8bit",
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 8,
+    "max_seq_tokens": 720,
+    "precision": "4-bit NF4 base + FP16 frozen embeddings + FP32 LoRA master weights (merged to tied FP16)",
+    "gradient_checkpointing": true,
+    "chunked_lm_head_tokens": 64,
+    "chat_template_enable_thinking": true,
+    "lora_config": {
+      "r": 32,
+      "lora_alpha": 64,
+      "lora_dropout": 0.0,
+      "use_dora": false,
+      "bias": "none",
+      "task_type": "CAUSAL_LM",
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    }
+  },
+  "datasets_and_generators": {
+    "stage1_format_prior": {
+      "run": "dft_v2 (checkpoint-60 scaled at 0.25x for rollout harvesting only; rft_v3 trained from fresh LoRA-32 on untouched Qwen/Qwen3-1.7B)",
+      "file": "data/train_dft.jsonl",
+      "rows": 5791,
+      "script": "training/build_verified_corpus.py"
+    },
+    "stage2_final_training_corpus": {
+      "file": "data/train_onpolicy_rft.jsonl",
+      "rows_total": 102,
+      "rows_within_720_tokens": 101,
+      "script": "training/build_onpolicy_rft.py",
+      "harvest_sampling": {
+        "prompts_sampled": 178,
+        "rollouts_per_prompt": 3,
+        "total_rollouts_generated": 534,
+        "temperature": 0.7,
+        "top_p": 0.95,
+        "top_k": 20,
+        "max_keep_tokens": 620,
+        "maxent_difficulty_weights": {
+          "pass_1_of_3": 1.6,
+          "pass_2_of_3": 1.25,
+          "pass_3_of_3": 0.85
+        }
+      },
+      "official_8_classes_included": [
+        "arith",
+        "blood",
+        "calendar",
+        "coding",
+        "direction",
+        "scheduling",
+        "seating",
+        "series"
+      ],
+      "procedural_step_solvers_included": [
+        "differences",
+        "interleaved",
+        "ranking_chain",
+        "swaps",
+        "coded_kinship",
+        "calendar_mod"
+      ],
+      "custom_ood_aptitude_generators_included": [
+        "syllogisms",
+        "coded_inequalities",
+        "knights_knaves",
+        "mini_sudoku_4x4",
+        "venn_inclusion",
+        "machine_input_output",
+        "operator_swap_bodmas",
+        "combinatorics_count"
+      ],
+      "ablation_external_hf_datasets_disclosed": [
+        "MiniMaxAI/SynLogic (MIT)",
+        "WildEval/ZebraLogic (MIT)",
+        "openai/gsm8k (MIT)",
+        "deepmind/aqua_rat (Apache-2.0)"
+      ],
+      "decontamination": "Zero overlap with starter-kit dev.jsonl (1,000 rows), data/validation.jsonl (1,050 rows), data/test.jsonl (2,900 rows), and 5 sacred held-out unseen families (grid, social_lookup, clock, photo, turns)."
+    }
+  },
+  "data_stats": {
+    "train": 101,
+    "train_dropped_too_long": 1,
+    "val": 119,
+    "val_dropped": 1,
+    "tok_mean": 372.0,
+    "tok_p50": 345,
+    "tok_p95": 639,
+    "tok_max": 717,
+    "target_tokens": 25775
+  },
+  "versions": {
+    "python": "3.11.9",
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "trl": "1.20.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.51.0",
+    "safetensors": "0.8.0"
+  }
+}

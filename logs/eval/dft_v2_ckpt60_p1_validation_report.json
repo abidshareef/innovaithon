@@ -1,0 +1,341 @@
+{
+  "n": 42,
+  "generated": 42,
+  "answer_line_rate": 1.0,
+  "truncated_rate": 0.0,
+  "mean_tokens_per_puzzle": 196.8,
+  "mean_tokens_per_sample": 196.8,
+  "mean_samples_per_puzzle": 1.0,
+  "overall_micro_acc": 0.40476190476190477,
+  "split_macro_acc": {
+    "ext_seen": 0.6190476190476191,
+    "unseen": 0.2,
+    "harder": 0.125,
+    "seen": 0.25
+  },
+  "objective_proxy": 0.1857235621468918,
+  "per_task": {
+    "family/arithmetic": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/branch": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/calendar": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/clock": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/coded_family": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/generation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/in_laws": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/inverse": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/photo": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/seating": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "family/substitution": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "family/turns": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "kit/arith": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/blood": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/calendar": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/coding": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "kit/direction": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "kit/scheduling": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/seating": {
+      "acc": 0.0,
+      "n": 2
+    },
+    "kit/series": {
+      "acc": 0.5,
+      "n": 2
+    },
+    "reasoning/alternating": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/assignment": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "reasoning/differences": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/family_lookup": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/grid": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "reasoning/interleaved": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/kinship": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "reasoning/navigation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "reasoning/ranking": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/shared_ancestor": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/social_lookup": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "reasoning/swaps": {
+      "acc": 1.0,
+      "n": 1
+    }
+  },
+  "per_split_task": {
+    "ext_seen|family/arithmetic": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/branch": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/calendar": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/coded_family": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/generation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/in_laws": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/inverse": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/seating": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|family/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|family/substitution": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/alternating": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/assignment": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/differences": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/family_lookup": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/interleaved": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/kinship": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/navigation": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/ranking": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/shared_ancestor": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "ext_seen|reasoning/swaps": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "harder|kit/arith": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/blood": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/calendar": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/coding": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/direction": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "harder|kit/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "harder|kit/series": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/arith": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/blood": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/calendar": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/coding": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "seen|kit/direction": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/scheduling": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/seating": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "seen|kit/series": {
+      "acc": 1.0,
+      "n": 1
+    },
+    "unseen|family/clock": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|family/photo": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|family/turns": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|reasoning/grid": {
+      "acc": 0.0,
+      "n": 1
+    },
+    "unseen|reasoning/social_lookup": {
+      "acc": 1.0,
+      "n": 1
+    }
+  },
+  "name": "dft_v2_ckpt60_p1",
+  "split": "validation",
+  "adapter": "models/checkpoints/dft_v2/checkpoint-60",
+  "args": {
+    "split": "validation",
+    "name": "dft_v2_ckpt60_p1",
+    "adapter": "models/checkpoints/dft_v2/checkpoint-60",
+    "per_task": 1,
+    "wave1": 1,
+    "wave2": 0,
+    "temperature": 0.0,
+    "think_budget": 896,
+    "max_new": 1024,
+    "batch_seqs": 8,
+    "enable_thinking": true
+  }
+}

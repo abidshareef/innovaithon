@@ -1,0 +1,33 @@
+{
+  "total_pure_onpolicy": 146,
+  "official_8_counts": {
+    "arith": 8,
+    "blood": 7,
+    "calendar": 8,
+    "coding": 6,
+    "direction": 4,
+    "scheduling": 5,
+    "seating": 3,
+    "series": 8
+  },
+  "official_8_effective_weight": {
+    "arith": 9.65,
+    "blood": 10.4,
+    "calendar": 11.75,
+    "coding": 11.67,
+    "direction": 11.5,
+    "scheduling": 11.84,
+    "seating": 11.38,
+    "series": 10.2
+  },
+  "by_source": {
+    "kit": 49,
+    "ood_aptitude": 40,
+    "hf_gsm8k": 6,
+    "procedural_step": 33,
+    "hf_synlogic": 7,
+    "hf_zebralogic": 6,
+    "hf_aqua_rat": 5
+  },
+  "n_distinct_tasks": 28
+}

@@ -1,0 +1,42 @@
+{
+  "run_name": "rft_v3",
+  "gpus": [
+    "NVIDIA GeForce RTX 3050 Laptop GPU"
+  ],
+  "gpu_vram_gb": 4.0,
+  "gpu_peak_allocated_gb": 2.128,
+  "gpu_driver": "566.07",
+  "gpu_compute_capability": "8.6",
+  "cpu": "AMD Ryzen 7 7435HS (8C/16T)",
+  "host_machine": "ASUS TUF Gaming A15 FA506NCR",
+  "system_ram_gib": 15.82,
+  "wall_seconds": 410,
+  "gpu_hours": 0.114,
+  "pipeline_breakdown_gpu_hours": {
+    "stage1_dft_v2_240steps_seconds": 3941.2,
+    "stage1_dft_v2_gpu_hours": 1.095,
+    "onpolicy_rollout_harvest_534gens_seconds": 1890.0,
+    "onpolicy_rollout_harvest_gpu_hours": 0.525,
+    "stage2_rft_v3_50steps_seconds": 410.3,
+    "stage2_rft_v3_gpu_hours": 0.114,
+    "total_pipeline_gpu_hours_submitted_model": 1.734,
+    "all_ablation_runs_total_gpu_hours": 3.42
+  },
+  "global_steps": 50,
+  "train_loss": 0.07295779556035996,
+  "best_eval_loss": 3.4728035926818848,
+  "train_tokens_per_s": 362.7,
+  "n_params": 1720574976,
+  "tie_word_embeddings": true,
+  "weight_sha256": {
+    "model.safetensors": "41a8c22f298e928ed04e69a3ff9e4ccfe2a5c0135287951f54f734abd587a6e7"
+  },
+  "provenance_sha256": {
+    "merged_checkpoint_model.safetensors": "41a8c22f298e928ed04e69a3ff9e4ccfe2a5c0135287951f54f734abd587a6e7",
+    "unmerged_rft_v3_adapter_model.safetensors": "ab05935ca7ac584d4639a0fd42110c23f9444cc4ebe6a58236e5375ff0d9d325",
+    "config.json": "169d1fe7ff4d03083f863ef8bb9bbbc5395406395890963e9010996802f63b19",
+    "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+    "tokenizer_config.json": "b3d4aae9670f7c2de3e3b32675b0118e7e7b517544f5ab32efe04bd74f2238c1",
+    "chat_template.jinja": "51fa65c79bb57f058dc7ef8734884bd325fe9d45bb03a61bfef59785d3bc2da9"
+  }
+}

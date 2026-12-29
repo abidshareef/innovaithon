@@ -1,0 +1,57 @@
+run_name: rft_v3
+base_model: Qwen/Qwen3-1.7B
+architecture: Qwen3ForCausalLM
+tie_word_embeddings: true
+n_params: 1720574976
+trainable_lora_params: 34865152
+
+seeds:
+  training_seed: 1234
+  corpus_builder_seed: 1234
+  rollout_harvest_seed: 1537
+
+hyperparameters:
+  method: Pure On-Policy Concise RFT + Floor-Stabilized Dynamic Fine-Tuning (DFT)
+  loss_mode: dft
+  tau_floor: 0.20
+  max_steps: 50
+  epochs_completed: 3.8713
+  learning_rate: 5.0e-5
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  optimizer: paged_adamw_8bit
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  max_seq_tokens: 720
+  chunked_lm_head_tokens: 64
+  enable_thinking: true
+  lora_r: 32
+  lora_alpha: 64
+  lora_dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+datasets:
+  stage1_prior_corpus: data/train_dft.jsonl (5791 verified step-by-step traces across 22 tasks)
+  stage2_final_corpus: data/train_onpolicy_rft.jsonl (102 pure on-policy <think> rollouts; 101 <= 720 tok)
+  official_classes: [arith, blood, calendar, coding, direction, scheduling, seating, series]
+  procedural_solvers: [differences, interleaved, ranking_chain, swaps, coded_kinship, calendar_mod]
+  custom_ood_generators: [syllogisms, coded_inequalities, knights_knaves, mini_sudoku_4x4, venn_inclusion, machine_input_output, operator_swap_bodmas, combinatorics_count]
+  ablation_hf_datasets:
+    - MiniMaxAI/SynLogic (MIT)
+    - WildEval/ZebraLogic (MIT)
+    - openai/gsm8k (MIT)
+    - deepmind/aqua_rat (Apache-2.0)
+
+hardware:
+  gpu: NVIDIA GeForce RTX 3050 Laptop GPU (4.0 GB GDDR6, Compute Capability 8.6, Driver 566.07)
+  cpu: AMD Ryzen 7 7435HS (8 Cores / 16 Threads)
+  ram_gb: 15.82
+  stage2_wall_seconds: 410.3
+  stage2_gpu_hours: 0.114
+  full_pipeline_wall_seconds: 6241.5
+  full_pipeline_gpu_hours: 1.734
+
+weight_sha256:
+  model.safetensors: 41a8c22f298e928ed04e69a3ff9e4ccfe2a5c0135287951f54f734abd587a6e7
